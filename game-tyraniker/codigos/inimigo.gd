@@ -4,10 +4,10 @@ extends CharacterBody2D
 
 @export var velocidade := 30.0
 @export var dano := 10
-@export var distancia_ataque := 20.0
+@export var distancia_ataque := 45.0
 @export var intervalo_ataque := 1.0
 @export var vida := 30
-@export var distancia_visao := 150.0
+@export var distancia_visao := 80.0
 var tempo_desvio := 0.0
 var lado_desvio := 0.6
 

@@ -50,6 +50,7 @@
 [ext_resource type="AudioStream" uid="uid://dy4ug85yrifq0" path="res://recursos/sons dos monstros/Dragon_Emerge.ogg" id="48_lbkx6"]
 [ext_resource type="AudioStream" uid="uid://bsphorw1uqyts" path="res://recursos/sons dos monstros/Hornet_Attack.ogg" id="49_nt3dy"]
 [ext_resource type="AudioStream" uid="uid://drppprvnkc103" path="res://recursos/sons dos monstros/Orc_Attack.ogg" id="50_7invj"]
+[ext_resource type="PackedScene" uid="uid://bwfd1noia5lbb" path="res://cenas/fim_de_jogo.tscn" id="51_sik73"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_nrd35"]
 texture = ExtResource("1_u1vf7")
@@ -6656,7 +6657,7 @@ tile_map_data = PackedByteArray("AAA3AC8AAAAFAAsAAAA3ADAAAAAFAAwAAAA3ADEAAAAFAA0
 tile_set = SubResource("TileSet_40i3p")
 
 [node name="radio_musica" parent="." unique_id=2017213366 instance=ExtResource("13_e7vqn")]
-position = Vector2(912, 844)
+position = Vector2(911, 845)
 
 [node name="teto" type="TileMapLayer" parent="." unique_id=2036277417]
 z_index = 1
@@ -6972,3 +6973,5 @@ script = ExtResource("45_2nogg")
 
 [node name="gritos" type="AudioStreamPlayer" parent="gritos_criaturas" unique_id=793534339]
 stream = SubResource("AudioStreamRandomizer_3sy6q")
+
+[node name="fim_de_jogo" parent="." unique_id=881131967 instance=ExtResource("51_sik73")]

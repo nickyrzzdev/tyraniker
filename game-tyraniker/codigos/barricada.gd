@@ -55,7 +55,7 @@ func consertar() -> void:
 
 
 func atualizar_cor() -> void:
-#escurece enquanto vai perdendp vida (lerp que faz isso, e faz simultaneamente enquanto a barricada vai perdendo vida)
+#escurece enquanto vai perdendp vida (lerp que faz isso e faz simultaneamente enquanto a barricada vai perdendo vida)
 	$Sprite2D.modulate = Color.WHITE.lerp(Color.DARK_RED, 1.0 - float(vida) / vida_maxima)
 
 func _ao_entrar_corpo(corpo: Node2D) -> void:

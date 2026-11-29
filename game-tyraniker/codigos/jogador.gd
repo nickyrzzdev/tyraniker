@@ -3,9 +3,7 @@ extends CharacterBody2D
 @export var velocidade: float = 50.0
 @export var corrida: float = 90
 @export var dano_machado := 10
-@export var intervalo_ataque := 0.5
 @onready var sprite = $AnimatedSprite2D
-var tempo_ataque := 0.0
 var ultima_direcao := "baixo"
 var atacando := false
 
@@ -16,7 +14,6 @@ func _physics_process(_delta: float) -> void:
 	if Input.is_action_just_pressed("atacar") and GameState.tem_machado and not atacando:
 		atacando = true
 		sprite.play("ataque_" + ultima_direcao)
-		print("ataque: ", $area_ataque.get_overlapping_bodies())  # TEMPORÁRIO
 		for corpo in $area_ataque.get_overlapping_bodies():
 			if corpo.is_in_group("inimigo"):
 				corpo.receber_dano(dano_machado)

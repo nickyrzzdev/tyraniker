@@ -2,7 +2,7 @@ extends Node2D
 
 @export var cena_inimigo: PackedScene
 @export var pontos: Node2D
-@export var qtd_inimigos := 8
+@export var qtd_inimigos := 4
 @export var intervalo := 5.0
 
 @onready var timer: Timer = $timer_spawn

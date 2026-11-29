@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://6nll5cb7hk36"
+path="res://.godot/imported/DavidKBD - InterstellarPack - 01 - Interstellar.ogg-ebf517065ed62b60ed965d242ffb83a4.oggvorbisstr"
+
+[deps]
+
+source_file="res://recursos/musicas/DavidKBD - InterstellarPack - 01 - Interstellar.ogg"
+dest_files=["res://.godot/imported/DavidKBD - InterstellarPack - 01 - Interstellar.ogg-ebf517065ed62b60ed965d242ffb83a4.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

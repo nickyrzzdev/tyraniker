@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://drv6bevtrpfn3"
+path="res://.godot/imported/DavidKBD - InterstellarPack - 07 - Electric Firework.ogg-f5fdc662895e3622d5b70380e55d1f66.oggvorbisstr"
+
+[deps]
+
+source_file="res://recursos/musicas/DavidKBD - InterstellarPack - 07 - Electric Firework.ogg"
+dest_files=["res://.godot/imported/DavidKBD - InterstellarPack - 07 - Electric Firework.ogg-f5fdc662895e3622d5b70380e55d1f66.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

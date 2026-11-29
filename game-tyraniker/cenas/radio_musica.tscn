@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://cq028nwutxdtb"]
+
+[ext_resource type="Texture2D" uid="uid://bad48fmndobyl" path="res://recursos/itens/radio.png" id="1_6gmji"]
+[ext_resource type="Script" uid="uid://cx2521q7wnxcp" path="res://codigos/radio_musica.gd" id="1_susu7"]
+[ext_resource type="AudioStream" uid="uid://csue0ev8cpadv" path="res://recursos/musicas/Marina-Sena-Por-Supuesto.ogg" id="3_0lh2b"]
+[ext_resource type="AudioStream" uid="uid://uk1a1s8r1saw" path="res://recursos/musicas/Olivia-Rodrigo_-Chappell-Roan-expectations-_feat.-Chappell-Roan_.ogg" id="4_d7qn7"]
+[ext_resource type="AudioStream" uid="uid://te3htqk7qfux" path="res://recursos/musicas/Slayyyter-brand-new-chanel_.ogg" id="5_dyog5"]
+[ext_resource type="AudioStream" uid="uid://blqusuvvs8q8n" path="res://recursos/musicas/Slayyyter-crank-2.ogg" id="6_mcgjp"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_3sy6q"]
+radius = 45.01111
+
+[sub_resource type="AudioStreamPlaylist" id="AudioStreamPlaylist_3sy6q"]
+shuffle = true
+fade_time = 1.0
+stream_count = 4
+stream_0 = ExtResource("3_0lh2b")
+stream_1 = ExtResource("4_d7qn7")
+stream_2 = ExtResource("5_dyog5")
+stream_3 = ExtResource("6_mcgjp")
+
+[node name="radio_musica" type="Area2D" unique_id=2017213366]
+script = ExtResource("1_susu7")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1607498964]
+texture_filter = 1
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_6gmji")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1433950725]
+shape = SubResource("CircleShape2D_3sy6q")
+
+[node name="timer_recupera_sanidade" type="Timer" parent="." unique_id=616980659]
+
+[node name="musicaaaa" type="AudioStreamPlayer2D" parent="." unique_id=631472578]
+stream = SubResource("AudioStreamPlaylist_3sy6q")
+autoplay = true
+max_distance = 60.0

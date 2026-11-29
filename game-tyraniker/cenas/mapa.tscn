@@ -19,6 +19,7 @@
 [ext_resource type="Texture2D" uid="uid://doem1a8olspuf" path="res://recursos/tileset/HollowCreek_GasStation_Free/HollowCreek_GasStation_Free/buildings/canopy_roof.png" id="11_hyfuj"]
 [ext_resource type="Texture2D" uid="uid://dvj3y6xottx2v" path="res://recursos/tileset/tilesets_16x16/FL_Houses_16x16/Exterior/floor_and_decoratives_16x16.png" id="12_4nb6g"]
 [ext_resource type="Texture2D" uid="uid://bnd7wcuih5lye" path="res://recursos/tileset/HollowCreek_GasStation_Free/HollowCreek_GasStation_Free/props/hydrant.png" id="12_mwj4v"]
+[ext_resource type="PackedScene" uid="uid://cq028nwutxdtb" path="res://cenas/radio_musica.tscn" id="13_e7vqn"]
 [ext_resource type="Texture2D" uid="uid://kawfo8vb8f5y" path="res://recursos/tileset/HollowCreek_GasStation_Free/HollowCreek_GasStation_Free/props/shopping_cart.png" id="13_vv7np"]
 [ext_resource type="Texture2D" uid="uid://rmk8mgwjag7r" path="res://recursos/tileset/HollowCreek_GasStation_Free/HollowCreek_GasStation_Free/props/trash_can.png" id="14_f23i7"]
 [ext_resource type="Texture2D" uid="uid://dkp8m10war0eh" path="res://recursos/tileset/HollowCreek_GasStation_Free/HollowCreek_GasStation_Free/props/vending_machine.png" id="15_vjdwh"]
@@ -43,6 +44,12 @@
 [ext_resource type="Script" uid="uid://bvk42kjv4n8w" path="res://codigos/zona_casa.gd" id="41_1h4lo"]
 [ext_resource type="Script" uid="uid://cyv28af0f02ss" path="res://codigos/spawner_inimigos.gd" id="42_27eh2"]
 [ext_resource type="PackedScene" uid="uid://isydjhot7pup" path="res://cenas/inimigo.tscn" id="42_mqrtn"]
+[ext_resource type="Script" uid="uid://c6irmd0lrgem5" path="res://codigos/gritos_criaturas.gd" id="45_2nogg"]
+[ext_resource type="AudioStream" uid="uid://bpx2ko1o2ttqg" path="res://recursos/sons dos monstros/Behemoth_Attack.ogg" id="46_iwgir"]
+[ext_resource type="AudioStream" uid="uid://bcogo8qxc6l8q" path="res://recursos/sons dos monstros/Dragon_Attack.ogg" id="47_sik73"]
+[ext_resource type="AudioStream" uid="uid://dy4ug85yrifq0" path="res://recursos/sons dos monstros/Dragon_Emerge.ogg" id="48_lbkx6"]
+[ext_resource type="AudioStream" uid="uid://bsphorw1uqyts" path="res://recursos/sons dos monstros/Hornet_Attack.ogg" id="49_nt3dy"]
+[ext_resource type="AudioStream" uid="uid://drppprvnkc103" path="res://recursos/sons dos monstros/Orc_Attack.ogg" id="50_7invj"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_nrd35"]
 texture = ExtResource("1_u1vf7")
@@ -6613,6 +6620,15 @@ size = Vector2(89, 154)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_w11f4"]
 size = Vector2(111.5, 43)
 
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_3sy6q"]
+random_pitch = 1.0656005
+streams_count = 5
+stream_0/stream = ExtResource("46_iwgir")
+stream_1/stream = ExtResource("47_sik73")
+stream_2/stream = ExtResource("48_lbkx6")
+stream_3/stream = ExtResource("49_nt3dy")
+stream_4/stream = ExtResource("50_7invj")
+
 [node name="mapa" type="Node2D" unique_id=539876236]
 
 [node name="chao" type="TileMapLayer" parent="." unique_id=1843674295]
@@ -6638,6 +6654,9 @@ tile_set = SubResource("TileSet_302lp")
 [node name="interior" type="TileMapLayer" parent="casa1" unique_id=204649060]
 tile_map_data = PackedByteArray("AAA3AC8AAAAFAAsAAAA3ADAAAAAFAAwAAAA3ADEAAAAFAA0AAAA5AC8AAAAGAAsAAAA5ADAAAAAGAAwAAAA6AC8AAAAKAAsAAAA6ADAAAAAKAAwAAAA7ADAAAAAIAAkAAAA7ADEAAAAIAAoAAAA7ADIAAAAIAAkAAAA7ADMAAAAIAAoAAAA2ADIAAAAJAAkAAAA2ADMAAAAJAAoAAAA2ADQAAAAJAAkAAAA2ADUAAAAJAAoAAAA=")
 tile_set = SubResource("TileSet_40i3p")
+
+[node name="radio_musica" parent="." unique_id=2017213366 instance=ExtResource("13_e7vqn")]
+position = Vector2(912, 844)
 
 [node name="teto" type="TileMapLayer" parent="." unique_id=2036277417]
 z_index = 1
@@ -6945,3 +6964,11 @@ position = Vector2(968, 1191)
 
 [node name="Marker2D6" type="Marker2D" parent="pontos_spawn" unique_id=867548645]
 position = Vector2(1284, 910)
+
+[node name="gritos_criaturas" type="Node" parent="." unique_id=789884505]
+script = ExtResource("45_2nogg")
+
+[node name="timer_grito" type="Timer" parent="gritos_criaturas" unique_id=1036497971]
+
+[node name="gritos" type="AudioStreamPlayer" parent="gritos_criaturas" unique_id=793534339]
+stream = SubResource("AudioStreamRandomizer_3sy6q")

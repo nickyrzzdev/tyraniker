@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bcogo8qxc6l8q"
+path="res://.godot/imported/Dragon_Attack.ogg-ff7b065ef0cdf3e1ea59d040bb7287d8.oggvorbisstr"
+
+[deps]
+
+source_file="res://recursos/sons dos monstros/Dragon_Attack.ogg"
+dest_files=["res://.godot/imported/Dragon_Attack.ogg-ff7b065ef0cdf3e1ea59d040bb7287d8.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

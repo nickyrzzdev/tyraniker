@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://drppprvnkc103"
+path="res://.godot/imported/Orc_Attack.ogg-f8c1f5a59989d5bb61331579fdf3f076.oggvorbisstr"
+
+[deps]
+
+source_file="res://recursos/sons dos monstros/Orc_Attack.ogg"
+dest_files=["res://.godot/imported/Orc_Attack.ogg-f8c1f5a59989d5bb61331579fdf3f076.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

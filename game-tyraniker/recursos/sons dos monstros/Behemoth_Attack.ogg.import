@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bpx2ko1o2ttqg"
+path="res://.godot/imported/Behemoth_Attack.ogg-7ffbdef632eac7cd9ccaaec1452e536b.oggvorbisstr"
+
+[deps]
+
+source_file="res://recursos/sons dos monstros/Behemoth_Attack.ogg"
+dest_files=["res://.godot/imported/Behemoth_Attack.ogg-7ffbdef632eac7cd9ccaaec1452e536b.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

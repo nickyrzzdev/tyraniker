@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bsphorw1uqyts"
+path="res://.godot/imported/Hornet_Attack.ogg-c8a5b1ced71c06d06475437cfeaae700.oggvorbisstr"
+
+[deps]
+
+source_file="res://recursos/sons dos monstros/Hornet_Attack.ogg"
+dest_files=["res://.godot/imported/Hornet_Attack.ogg-c8a5b1ced71c06d06475437cfeaae700.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

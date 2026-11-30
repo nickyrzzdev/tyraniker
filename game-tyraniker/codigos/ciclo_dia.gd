@@ -1,8 +1,9 @@
 extends CanvasModulate
 
-@export var duracao_dia := 15
-@export var cor_noite := Color(0.2, 0.2, 0.3)
+@export var duracao_dia := 180
+@export var cor_noite := Color(0.22, 0.122, 0.472, 1.0)
 @onready var timer_dia: Timer = $timer_dia
+@onready var paleta: ColorRect = $"../efeito_tela/paleta"
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -18,6 +19,6 @@ func _process(delta: float) -> void:
 		return
 	var progresso = 1 - timer_dia.time_left / duracao_dia
 	color = Color.WHITE.lerp(cor_noite, progresso) #lerp mistura duas cores e escurece a tela gradualmnete
-
+	paleta.material.set_shader_parameter("tom", Vector3(color.r, color.g, color.b))
 func _ao_anoitecer() -> void:
 	GameState.comecar_noite()

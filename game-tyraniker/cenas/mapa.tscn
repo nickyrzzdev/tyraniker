@@ -6876,6 +6876,7 @@ rotation = 1.5462114
 
 [node name="ciclo_dia" type="CanvasModulate" parent="." unique_id=1893279504]
 script = ExtResource("32_fmmpp")
+cor_noite = Color(0.3882353, 0.4117647, 0.6745098, 1)
 
 [node name="timer_dia" type="Timer" parent="ciclo_dia" unique_id=57733236]
 
@@ -6887,6 +6888,15 @@ position = Vector2(953, 1000)
 
 [node name="barricada6" parent="barricadas" unique_id=2135049024 groups=["barricadas"] instance=ExtResource("34_hyfuj")]
 position = Vector2(982, 1000)
+
+[node name="barricada11" parent="barricadas" unique_id=947213926 groups=["barricadas"] instance=ExtResource("34_hyfuj")]
+position = Vector2(933, 928)
+
+[node name="barricada12" parent="barricadas" unique_id=1470193931 groups=["barricadas"] instance=ExtResource("34_hyfuj")]
+position = Vector2(967, 937)
+
+[node name="barricada13" parent="barricadas" unique_id=2096797039 groups=["barricadas"] instance=ExtResource("34_hyfuj")]
+position = Vector2(999, 927)
 
 [node name="barricada7" parent="barricadas" unique_id=20643612 groups=["barricadas"] instance=ExtResource("34_hyfuj")]
 position = Vector2(894, 1000)

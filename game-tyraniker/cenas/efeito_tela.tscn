@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://d4m70jw6h0k4x"]
 
 [ext_resource type="Shader" uid="uid://bxqu70knaugh6" path="res://shaders/wobble.gdshader" id="1_urts0"]
+[ext_resource type="Shader" uid="uid://c4krjut3kltw3" path="res://shaders/paleta.gdshader" id="2_0fif5"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_icduu"]
 shader = ExtResource("1_urts0")
@@ -8,10 +9,25 @@ shader_parameter/forca = 0.003
 shader_parameter/velocidade = 2.0
 shader_parameter/frequencia = 20.0
 
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_k24qt"]
+shader = ExtResource("2_0fif5")
+shader_parameter/tom = Vector3(1, 1, 1)
+shader_parameter/intensidade = 0.274000013015
+shader_parameter/brilho = 2.2810000608475
+
 [node name="efeito_tela" type="CanvasLayer" unique_id=982353340]
 
 [node name="wobble" type="ColorRect" parent="." unique_id=1991030733]
 material = SubResource("ShaderMaterial_icduu")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="paleta" type="ColorRect" parent="." unique_id=1966478232]
+material = SubResource("ShaderMaterial_k24qt")
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0

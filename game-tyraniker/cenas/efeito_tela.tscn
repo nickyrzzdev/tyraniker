@@ -12,7 +12,7 @@ shader_parameter/frequencia = 20.0
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_k24qt"]
 shader = ExtResource("2_0fif5")
 shader_parameter/tom = Vector3(1, 1, 1)
-shader_parameter/intensidade = 0.274000013015
+shader_parameter/intensidade = 0.070000003325
 shader_parameter/brilho = 2.2810000608475
 
 [node name="efeito_tela" type="CanvasLayer" unique_id=982353340]

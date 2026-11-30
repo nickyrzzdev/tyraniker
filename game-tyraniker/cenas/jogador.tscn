@@ -754,6 +754,17 @@ animations = [{
 [sub_resource type="CircleShape2D" id="CircleShape2D_3sy6q"]
 radius = 24.0
 
+[sub_resource type="Gradient" id="Gradient_4r1lo"]
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_3sy6q"]
+gradient = SubResource("Gradient_4r1lo")
+width = 256
+height = 256
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
+
 [node name="jogador" type="CharacterBody2D" unique_id=1521149699 groups=["jogador"]]
 z_index = 1
 collision_mask = 9
@@ -780,3 +791,8 @@ collision_mask = 8
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="area_ataque" unique_id=191968081]
 shape = SubResource("CircleShape2D_3sy6q")
+
+[node name="PointLight2D" type="PointLight2D" parent="." unique_id=1866460362]
+color = Color(1, 0.81960785, 0.22352941, 1)
+texture = SubResource("GradientTexture2D_3sy6q")
+texture_scale = 0.22

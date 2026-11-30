@@ -69,7 +69,7 @@ animations = [{
 }],
 "loop": 1,
 "name": &"monstro_1",
-"speed": 8.0
+"speed": 10.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -98,7 +98,7 @@ animations = [{
 }],
 "loop": 1,
 "name": &"monstro_2",
-"speed": 8.0
+"speed": 9.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -127,7 +127,7 @@ animations = [{
 }],
 "loop": 1,
 "name": &"monstro_3",
-"speed": 8.0
+"speed": 6.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -141,7 +141,7 @@ animations = [{
 }],
 "loop": 1,
 "name": &"monstro_4",
-"speed": 4.0
+"speed": 3.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -170,7 +170,7 @@ animations = [{
 }],
 "loop": 1,
 "name": &"monstro_5",
-"speed": 8.0
+"speed": 7.0
 }]
 
 [node name="inimigo" type="CharacterBody2D" unique_id=1527458784 groups=["inimigo"]]
@@ -186,6 +186,6 @@ shape = SubResource("RectangleShape2D_3sy6q")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1865492649]
 scale = Vector2(0.5, 0.552)
 sprite_frames = SubResource("SpriteFrames_3sy6q")
-animation = &"monstro_1"
+animation = &"monstro_4"
 autoplay = "monstro_1"
-frame_progress = 0.2551713
+frame_progress = 0.6903879

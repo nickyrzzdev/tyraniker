@@ -661,7 +661,7 @@ animations = [{
 }],
 "loop": 1,
 "name": &"parado_baixo",
-"speed": 8.0
+"speed": 6.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -690,7 +690,7 @@ animations = [{
 }],
 "loop": 1,
 "name": &"parado_cima",
-"speed": 8.0
+"speed": 6.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -719,7 +719,7 @@ animations = [{
 }],
 "loop": 1,
 "name": &"parado_direita",
-"speed": 8.0
+"speed": 6.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -748,7 +748,7 @@ animations = [{
 }],
 "loop": 1,
 "name": &"parado_esquerda",
-"speed": 8.0
+"speed": 6.0
 }]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_3sy6q"]
@@ -783,7 +783,7 @@ position_smoothing_speed = 60.0
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=121169523]
 sprite_frames = SubResource("SpriteFrames_3sy6q")
-animation = &"ataque_esquerda"
+animation = &"ataque_baixo"
 
 [node name="area_ataque" type="Area2D" parent="." unique_id=955956129]
 collision_layer = 0

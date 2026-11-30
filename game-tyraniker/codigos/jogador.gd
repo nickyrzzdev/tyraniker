@@ -6,9 +6,12 @@ extends CharacterBody2D
 @onready var sprite = $AnimatedSprite2D
 var ultima_direcao := "baixo"
 var atacando := false
+@onready var luz: PointLight2D = $PointLight2D
 
 func _ready() -> void:
 	sprite.animation_finished.connect(_on_animacao_terminou)
+	luz.visible = false
+	GameState.noite_comecou.connect(_ao_anoitecer)
 
 func _physics_process(_delta: float) -> void:
 	if Input.is_action_just_pressed("atacar") and GameState.tem_machado and not atacando:
@@ -54,3 +57,5 @@ func receber_dano(valor: int) -> void:
 	GameState.alterar_sanidade(-valor) #perde sanidadeao recber dano
 func _on_animacao_terminou() -> void:
 	atacando = false
+func _ao_anoitecer() -> void:
+	luz.visible = true

@@ -2,6 +2,7 @@
 
 [ext_resource type="Shader" uid="uid://bxqu70knaugh6" path="res://shaders/wobble.gdshader" id="1_urts0"]
 [ext_resource type="Shader" uid="uid://c4krjut3kltw3" path="res://shaders/paleta.gdshader" id="2_0fif5"]
+[ext_resource type="Script" uid="uid://up17hywqto03" path="res://codigos/wobble.gd" id="3_k24qt"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_k24qt"]
 shader = ExtResource("2_0fif5")
@@ -26,12 +27,12 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 
-[node name="wobble" type="ColorRect" parent="paleta" unique_id=1991030733]
+[node name="wobble" type="ColorRect" parent="." unique_id=1991030733]
 material = SubResource("ShaderMaterial_icduu")
-layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
+script = ExtResource("3_k24qt")

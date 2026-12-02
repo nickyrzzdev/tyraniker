@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="game_tyraniker"
-run/main_scene="uid://ch655n3x7cyo1"
+run/main_scene="uid://dcqb86a1y3jgq"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 

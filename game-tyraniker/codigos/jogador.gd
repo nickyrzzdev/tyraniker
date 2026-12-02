@@ -7,6 +7,7 @@ extends CharacterBody2D
 var ultima_direcao := "baixo"
 var atacando := false
 @onready var luz: PointLight2D = $PointLight2D
+@onready var som_ataque: AudioStreamPlayer = $som_ataque
 
 func _ready() -> void:
 	sprite.animation_finished.connect(_on_animacao_terminou)
@@ -17,6 +18,7 @@ func _physics_process(_delta: float) -> void:
 	if Input.is_action_just_pressed("atacar") and GameState.tem_machado and not atacando:
 		atacando = true
 		sprite.play("ataque_" + ultima_direcao)
+		som_ataque.play()
 		for corpo in $area_ataque.get_overlapping_bodies():
 			if corpo.is_in_group("inimigo"):
 				corpo.receber_dano(dano_machado)

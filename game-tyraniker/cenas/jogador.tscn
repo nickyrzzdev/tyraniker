@@ -13,6 +13,7 @@
 [ext_resource type="Texture2D" uid="uid://doan1k8ucsfht" path="res://recursos/jogador/ATTACK 1/attack1_right.png" id="8_mi5lp"]
 [ext_resource type="Texture2D" uid="uid://cnheo6328cbgb" path="res://recursos/jogador/ATTACK 1/attack1_left.png" id="9_484bh"]
 [ext_resource type="Texture2D" uid="uid://dj6227obflh0y" path="res://recursos/jogador/IDLE/idle_left.png" id="9_mi5lp"]
+[ext_resource type="AudioStream" uid="uid://c8wtdfp7pp6nm" path="res://recursos/efeitos sonoros/WEAPSwrd_BaseMetal_HoveAud_SwordCombat_03.wav" id="14_rge55"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_w11f4"]
 
@@ -796,3 +797,6 @@ shape = SubResource("CircleShape2D_3sy6q")
 color = Color(1, 0.81960785, 0.22352941, 1)
 texture = SubResource("GradientTexture2D_3sy6q")
 texture_scale = 0.22
+
+[node name="som_ataque" type="AudioStreamPlayer" parent="." unique_id=471413521]
+stream = ExtResource("14_rge55")

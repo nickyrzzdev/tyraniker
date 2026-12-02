@@ -5,6 +5,7 @@ extends Node2D
 @export var qtd_sal := 20
 @export var qtd_machado := 1
 
+
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	var lista = pontos_itens.get_children()

@@ -1,6 +1,6 @@
 extends CanvasModulate
 
-@export var duracao_dia := 10
+@export var duracao_dia := 120
 @export var cor_noite := Color(0.22, 0.122, 0.472, 1.0)
 @onready var timer_dia: Timer = $timer_dia
 @onready var paleta: ColorRect = $"../efeito_tela/paleta"

@@ -1,6 +1,6 @@
 extends ColorRect
 
-@export var efeito_zoado_minimo := 0.003
+@export var efeito_zoado_minimo := 0.000
 @export var efeito_zoado_maximo := 0.015
 
 func _ready() -> void:

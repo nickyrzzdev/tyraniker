@@ -52,6 +52,9 @@
 [ext_resource type="AudioStream" uid="uid://drppprvnkc103" path="res://recursos/sons dos monstros/Orc_Attack.ogg" id="50_7invj"]
 [ext_resource type="PackedScene" uid="uid://bwfd1noia5lbb" path="res://cenas/fim_de_jogo.tscn" id="51_sik73"]
 [ext_resource type="PackedScene" uid="uid://d4m70jw6h0k4x" path="res://cenas/efeito_tela.tscn" id="52_lbkx6"]
+[ext_resource type="Script" uid="uid://c57ppau8l7d7c" path="res://codigos/musica_ambiente.gd" id="53_f6a6i"]
+[ext_resource type="AudioStream" uid="uid://d2hdi78eb0ljd" path="res://recursos/musica ambiente/PSX Empty Halls.wav" id="54_7yngl"]
+[ext_resource type="AudioStream" uid="uid://b7k3y87sxeo2h" path="res://recursos/musica ambiente/Indoor_Loop.wav" id="55_5jclv"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_nrd35"]
 texture = ExtResource("1_u1vf7")
@@ -6976,3 +6979,13 @@ stream = SubResource("AudioStreamRandomizer_3sy6q")
 [node name="fim_de_jogo" parent="." unique_id=881131967 instance=ExtResource("51_sik73")]
 
 [node name="efeito_tela" parent="." unique_id=982353340 instance=ExtResource("52_lbkx6")]
+
+[node name="musica_ambiente" type="Node" parent="." unique_id=831911329]
+script = ExtResource("53_f6a6i")
+
+[node name="ambiente_dia" type="AudioStreamPlayer" parent="musica_ambiente" unique_id=432268246]
+stream = ExtResource("54_7yngl")
+autoplay = true
+
+[node name="ambiente_noite" type="AudioStreamPlayer" parent="musica_ambiente" unique_id=158145672]
+stream = ExtResource("55_5jclv")

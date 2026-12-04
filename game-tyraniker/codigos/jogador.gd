@@ -61,3 +61,5 @@ func _on_animacao_terminou() -> void:
 	atacando = false
 func _ao_anoitecer() -> void:
 	luz.visible = true
+func _ao_amanhecer() -> void:
+	luz.visible = false

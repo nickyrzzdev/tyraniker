@@ -1,6 +1,6 @@
 extends Area2D
 
-@export var recuperacao := 2
+@export var recuperacao := 5
 @export var intervalo := 1.0
 @onready var timer: Timer = $timer_recupera_sanidade
 

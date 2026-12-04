@@ -7,9 +7,11 @@ signal machado_obtido
 signal sanidade_mudou(valor: int)
 signal noite_comecou
 signal jogo_terminou(venceu: bool)
+signal dia_iniciado
 
 #a sanidade do prota vai de 0 a 100
 const SANIDADE_MAX := 100
+const NOITES_TOTAL := 3
 
 #inicializacao dos items e da sanidade que comeca em 100 (e do signal da noite)
 var madeira := 0
@@ -18,11 +20,7 @@ var tem_machado := false
 var sanidade := SANIDADE_MAX
 var eh_noite := false
 var terminou := false
-
-func comecar_noite() -> void:
-	eh_noite = true
-	noite_comecou.emit() #emite o sinal pra noite cmecar
-
+var noite_atual := 0
 
 func adicionar_item(tipo: Item.Tipo) -> void:
 	#match funciona da mesma forma que o match case de python
@@ -71,3 +69,13 @@ func resetar() -> void: #o gamestate eh autoload se nao resetar os valores ficam
 	sanidade = SANIDADE_MAX
 	eh_noite = false
 	terminou = false
+	noite_atual = 0
+
+func iniciar_noite() -> void:
+	eh_noite = true #se for de noite
+	noite_atual += 1 #conta as noites que se passam
+	noite_comecou.emit() #emite sinal diznedo qie a noite comecou
+
+func iniciar_dia() -> void:
+	eh_noite = false #se nao for de noite 
+	dia_iniciado.emit() #sinal pra inciar o dia

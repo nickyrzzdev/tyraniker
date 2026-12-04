@@ -51,7 +51,6 @@ layout_mode = 2
 text = "SAIR DO JOGO"
 
 [node name="creditos" type="Control" parent="." unique_id=1146591220]
-visible = false
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -98,6 +97,9 @@ FREE Adventurer 2D Pixel Art | https://xzany.itch.io/top-down-adventurer-charact
 horizontal_alignment = 1
 
 [node name="voltar" type="Button" parent="creditos" unique_id=48485896]
+modulate = Color(0, 0, 0, 1)
+self_modulate = Color(0, 0, 0, 1)
 layout_mode = 0
-offset_right = 8.0
-offset_bottom = 8.0
+offset_right = 89.0
+offset_bottom = 39.0
+text = "VOLTAR"

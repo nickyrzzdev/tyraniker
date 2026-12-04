@@ -19,5 +19,5 @@ func aperta_creditos() -> void:
 	opcoes.hide()
 	creditos.show()
 func aperta_voltar() -> void:
-	opcoes.play()
+	opcoes.show()
 	creditos.hide()

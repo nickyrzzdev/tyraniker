@@ -2,11 +2,11 @@ extends StaticBody2D
 
 signal destruida
 
-@export var vida_maxima := 50
+@export var vida_maxima := 150
 var vida := 0
-@export var conserto:= 10
+@export var conserto:= 25
 var jogador_perto := false
-@export var duracao_sal := 15.0
+@export var duracao_sal := 25.0
 var tempo_sal := 0.0
 
 func _physics_process(delta: float) -> void:

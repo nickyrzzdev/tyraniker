@@ -783,7 +783,6 @@ limit_left = 0
 limit_top = 0
 limit_right = 2576
 limit_bottom = 1600
-position_smoothing_enabled = true
 position_smoothing_speed = 60.0
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=121169523]

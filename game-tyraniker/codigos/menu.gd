@@ -9,6 +9,9 @@ func _ready() -> void:
 	$opcoes/creditos.pressed.connect(aperta_creditos)
 	$opcoes/sair.pressed.connect(aperta_sair)
 	$creditos/voltar.pressed.connect(aperta_voltar)
+	if OS.has_feature("web"):
+		$opcoes/sair.hide()
+	# SUA VEZ: esconda o BotaoSair
 
 func aperta_jogar() -> void:
 	get_tree().change_scene_to_file("res://cenas/mapa.tscn")

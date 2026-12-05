@@ -36,11 +36,14 @@ grow_vertical = 2
 scale = Vector2(3, 3)
 
 [node name="titulo" type="Label" parent="opcoes" unique_id=1957452971]
+modulate = Color(0.5306851, 0, 0.13725758, 1)
 layout_mode = 2
+size_flags_horizontal = 4
+text = "TYRANIKER"
 
 [node name="jogar" type="Button" parent="opcoes" unique_id=114405733]
 layout_mode = 2
-text = "JOGAR NOVAMENTE"
+text = "JOGAR"
 
 [node name="creditos" type="Button" parent="opcoes" unique_id=1885689053]
 layout_mode = 2
@@ -51,6 +54,7 @@ layout_mode = 2
 text = "SAIR DO JOGO"
 
 [node name="creditos" type="Control" parent="." unique_id=1146591220]
+visible = false
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0

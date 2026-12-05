@@ -1,5 +1,8 @@
 extends CharacterBody2D
 
+
+@export var limite_min := Vector2(8, 8)
+@export var limite_max := Vector2(2568, 1592)
 @export var velocidade: float = 50.0
 @export var corrida: float = 90
 @export var dano_machado := 10
@@ -35,6 +38,7 @@ func _physics_process(_delta: float) -> void:
 	else:
 		velocity = velocidade * direcao
 	move_and_slide()
+	position = position.clamp(limite_min, limite_max)
 
 	if direcao == Vector2.ZERO:
 		sprite.play("parado_" + ultima_direcao) #toca a animacao de idle na direcaop que o player estiber

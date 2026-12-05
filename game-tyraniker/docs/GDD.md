@@ -20,10 +20,10 @@ O mundo foi tomado por criaturas interdimensionais e você é o único humano qu
 - Ficar longe da casa quando a noite cai reduz a sanidade.
 
 ### Noite (defesa)
-- Criaturas cercam a casa e atacam as **3 barricadas** (janelas/portas).
+- Criaturas cercam a casa e atacam as barricadas.
 - O jogador repara barricadas (gasta madeira) e usa sal grosso para repelir as criaturas.
 - Quem já encontrou o machado também pode matar as criaturas que entram. Sem ele, a defesa depende só de barricada e sal.
-- A **sanidade** cai com os chamados das criaturas e se recupera perto do rádio/música.
+- A **sanidade** cai com os gritos das criaturas e se recupera perto do rádio/música.
 
 ## 4. Recursos, itens e mecânicas
 | Elemento | Tipo | Função |
@@ -45,7 +45,7 @@ O mundo foi tomado por criaturas interdimensionais e você é o único humano qu
 - Assets desenhados por mim ou obtidos exclusivamente no itch.io (créditos no site).
 
 ## 7. Escopo (MVP)
-**Dentro:** 1 mapa, 1 casa, 3 noites, 2 recursos (madeira e sal grosso), 1 item-chave (machado), 1 tipo de criatura, HUD simples.
+**Dentro:** 1 mapa, 1 casa, 3 noites, 2 recursos (madeira e sal grosso), 1 item-chave (machado), 5 tipos de criatura, HUD simples.
 **Fora:** inventário em grade, crafting, save/load, vários mapas, pathfinding avançado.
 
 ## 8. Cronograma

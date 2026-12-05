@@ -1,0 +1,32 @@
+:root {
+  --fundo: #0d0d0f;
+  --texto: #d8d4cc;
+  --destaque: #8b1a1a;
+}
+
+body {
+  margin: 0;
+  background: var(--fundo);
+  color: var(--texto);
+  font-family: sans-serif;
+  line-height: 1.6;
+}
+
+header, main, footer {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+nav a {
+  color: var(--texto);
+  margin-right: 1rem;
+}
+
+nav a:hover {
+  color: var(--destaque);
+}
+
+h1, h2 {
+  color: var(--destaque);
+}

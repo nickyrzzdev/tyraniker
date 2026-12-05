@@ -12,7 +12,7 @@ func _ready() -> void:
 
 func _ao_terminar(venceu: bool) -> void:
 	if venceu:
-		titulo.text = "Você sobreviveu, agora alguém vem te resgatar...ou não"
+		titulo.text = "Voce sobreviveu, agora alguem vem te resgatar...ou nao"
 	else:
 		titulo.text = "As criaturas te dilaceraram. :O"
 	show()

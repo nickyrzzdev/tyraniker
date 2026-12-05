@@ -13,6 +13,7 @@ func _ready() -> void:
 	sprite.animation_finished.connect(_on_animacao_terminou)
 	luz.visible = false
 	GameState.noite_comecou.connect(_ao_anoitecer)
+	GameState.dia_iniciado.connect(_ao_amanhecer)
 
 func _physics_process(_delta: float) -> void:
 	if Input.is_action_just_pressed("atacar") and GameState.tem_machado and not atacando:

@@ -53,8 +53,8 @@
 [ext_resource type="PackedScene" uid="uid://bwfd1noia5lbb" path="res://cenas/fim_de_jogo.tscn" id="51_sik73"]
 [ext_resource type="PackedScene" uid="uid://d4m70jw6h0k4x" path="res://cenas/efeito_tela.tscn" id="52_lbkx6"]
 [ext_resource type="Script" uid="uid://c57ppau8l7d7c" path="res://codigos/musica_ambiente.gd" id="53_f6a6i"]
-[ext_resource type="AudioStream" uid="uid://d2hdi78eb0ljd" path="res://recursos/musica ambiente/PSX Empty Halls.wav" id="54_7yngl"]
-[ext_resource type="AudioStream" uid="uid://b7k3y87sxeo2h" path="res://recursos/musica ambiente/Indoor_Loop.wav" id="55_5jclv"]
+[ext_resource type="AudioStream" uid="uid://d37oblnvgjrt1" path="res://recursos/musica ambiente/PSX Empty Halls.ogg" id="54_f6a6i"]
+[ext_resource type="AudioStream" uid="uid://dn0lpa52moqdw" path="res://recursos/musica ambiente/Indoor_Loop.ogg" id="55_7yngl"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_nrd35"]
 texture = ExtResource("1_u1vf7")
@@ -6931,10 +6931,6 @@ shape = SubResource("RectangleShape2D_38how")
 position = Vector2(1012.25, 889.5)
 shape = SubResource("RectangleShape2D_w11f4")
 
-[node name="item" parent="." unique_id=840510904 instance=ExtResource("29_j36sj")]
-position = Vector2(832, 1034)
-tipo = 2
-
 [node name="spawner_inimigos" type="Node2D" parent="." unique_id=819476390 node_paths=PackedStringArray("pontos")]
 script = ExtResource("42_27eh2")
 cena_inimigo = ExtResource("42_mqrtn")
@@ -6945,28 +6941,28 @@ pontos = NodePath("../pontos_spawn")
 [node name="pontos_spawn" type="Node2D" parent="." unique_id=781988012]
 
 [node name="Marker2D" type="Marker2D" parent="pontos_spawn" unique_id=1466554303]
-position = Vector2(1285, 1152)
+position = Vector2(1208, 1104)
 
 [node name="Marker2D7" type="Marker2D" parent="pontos_spawn" unique_id=777269379]
-position = Vector2(658, 1180)
+position = Vector2(725, 1104)
 
 [node name="Marker2D8" type="Marker2D" parent="pontos_spawn" unique_id=1379854670]
-position = Vector2(1050, 548)
+position = Vector2(1045, 624)
 
 [node name="Marker2D2" type="Marker2D" parent="pontos_spawn" unique_id=1669693716]
-position = Vector2(647, 977)
+position = Vector2(727, 977)
 
 [node name="Marker2D3" type="Marker2D" parent="pontos_spawn" unique_id=379808153]
-position = Vector2(641, 733)
+position = Vector2(750, 747)
 
 [node name="Marker2D4" type="Marker2D" parent="pontos_spawn" unique_id=1621159589]
-position = Vector2(656, 583)
+position = Vector2(774, 677)
 
 [node name="Marker2D5" type="Marker2D" parent="pontos_spawn" unique_id=834976863]
-position = Vector2(968, 1191)
+position = Vector2(926, 1118)
 
 [node name="Marker2D6" type="Marker2D" parent="pontos_spawn" unique_id=867548645]
-position = Vector2(1284, 910)
+position = Vector2(1201, 912)
 
 [node name="gritos_criaturas" type="Node" parent="." unique_id=789884505]
 script = ExtResource("45_2nogg")
@@ -6984,8 +6980,8 @@ stream = SubResource("AudioStreamRandomizer_3sy6q")
 script = ExtResource("53_f6a6i")
 
 [node name="ambiente_dia" type="AudioStreamPlayer" parent="musica_ambiente" unique_id=432268246]
-stream = ExtResource("54_7yngl")
+stream = ExtResource("54_f6a6i")
 autoplay = true
 
 [node name="ambiente_noite" type="AudioStreamPlayer" parent="musica_ambiente" unique_id=158145672]
-stream = ExtResource("55_5jclv")
+stream = ExtResource("55_7yngl")

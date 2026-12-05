@@ -38,3 +38,15 @@ iframe {
   aspect-ratio: 16 / 9;
   border: 0;
 }
+
+.prints {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.prints img {
+  width: 100%;
+  max-width: 280px;
+  border: 1px solid var(--destaque);
+}

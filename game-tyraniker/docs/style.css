@@ -30,3 +30,11 @@ nav a:hover {
 h1, h2 {
   color: var(--destaque);
 }
+
+iframe {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border: 0;
+}

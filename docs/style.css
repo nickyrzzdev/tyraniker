@@ -50,3 +50,14 @@ iframe {
   max-width: 280px;
   border: 1px solid var(--destaque);
 }
+
+kbd {
+  background: #222;
+  border: 1px solid var(--destaque);
+  border-radius: 4px;
+  padding: 0 0.4rem;
+}
+
+h3 {
+  color: var(--texto);
+}

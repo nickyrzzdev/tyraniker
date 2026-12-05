@@ -6875,6 +6875,154 @@ rotation = 2.5628502
 position = Vector2(1660, 1353.0001)
 rotation = 1.5462114
 
+[node name="Marker2D54" type="Marker2D" parent="pontos_itens" unique_id=1931232216]
+position = Vector2(1178, 755.0001)
+rotation = 1.5462114
+
+[node name="Marker2D55" type="Marker2D" parent="pontos_itens" unique_id=50898516]
+position = Vector2(1198, 815.00006)
+rotation = 1.5462114
+
+[node name="Marker2D56" type="Marker2D" parent="pontos_itens" unique_id=2119668541]
+position = Vector2(1080.0001, 785)
+rotation = 1.5462114
+
+[node name="Marker2D57" type="Marker2D" parent="pontos_itens" unique_id=2009804623]
+position = Vector2(1123, 711.99994)
+rotation = 1.5462114
+
+[node name="Marker2D58" type="Marker2D" parent="pontos_itens" unique_id=923371953]
+position = Vector2(1002, 707)
+rotation = 1.5462114
+
+[node name="Marker2D59" type="Marker2D" parent="pontos_itens" unique_id=574861620]
+position = Vector2(907, 692.00006)
+rotation = 1.5462114
+
+[node name="Marker2D60" type="Marker2D" parent="pontos_itens" unique_id=1324278048]
+position = Vector2(803.99994, 792)
+rotation = 1.5462114
+
+[node name="Marker2D61" type="Marker2D" parent="pontos_itens" unique_id=397301865]
+position = Vector2(778.99994, 892.00006)
+rotation = 1.5462114
+
+[node name="Marker2D62" type="Marker2D" parent="pontos_itens" unique_id=498896533]
+position = Vector2(797, 1075)
+rotation = 1.5462114
+
+[node name="Marker2D63" type="Marker2D" parent="pontos_itens" unique_id=350344876]
+position = Vector2(807.00006, 1371.0001)
+rotation = 1.5462114
+
+[node name="Marker2D64" type="Marker2D" parent="pontos_itens" unique_id=1287124168]
+position = Vector2(984.99994, 1233)
+rotation = 1.5462114
+
+[node name="Marker2D65" type="Marker2D" parent="pontos_itens" unique_id=2063724610]
+position = Vector2(659.00006, 1366.0001)
+rotation = 1.5462114
+
+[node name="Marker2D66" type="Marker2D" parent="pontos_itens" unique_id=784894921]
+position = Vector2(710, 1175)
+rotation = 1.5462114
+
+[node name="Marker2D67" type="Marker2D" parent="pontos_itens" unique_id=358098670]
+position = Vector2(660.00006, 1213)
+rotation = -1.0862778
+
+[node name="Marker2D68" type="Marker2D" parent="pontos_itens" unique_id=426262529]
+position = Vector2(650, 1158.0001)
+rotation = -1.0862778
+
+[node name="Marker2D69" type="Marker2D" parent="pontos_itens" unique_id=700276120]
+position = Vector2(823.00006, 1181)
+rotation = -1.0862778
+
+[node name="Marker2D70" type="Marker2D" parent="pontos_itens" unique_id=720578609]
+position = Vector2(1056, 1189.0001)
+rotation = -1.0862778
+
+[node name="Marker2D71" type="Marker2D" parent="pontos_itens" unique_id=415784216]
+position = Vector2(1203.9999, 1023)
+rotation = -1.0862778
+
+[node name="Marker2D72" type="Marker2D" parent="pontos_itens" unique_id=68671828]
+position = Vector2(1289, 877)
+rotation = -1.0862778
+
+[node name="Marker2D73" type="Marker2D" parent="pontos_itens" unique_id=972484453]
+position = Vector2(1213.9999, 681)
+rotation = -1.0862778
+
+[node name="Marker2D74" type="Marker2D" parent="pontos_itens" unique_id=1429536293]
+position = Vector2(1233.9999, 543)
+rotation = -1.0862778
+
+[node name="Marker2D75" type="Marker2D" parent="pontos_itens" unique_id=199901489]
+position = Vector2(1508, 540)
+rotation = -1.0862778
+
+[node name="Marker2D76" type="Marker2D" parent="pontos_itens" unique_id=217363941]
+position = Vector2(1757, 549.99994)
+rotation = -1.0862778
+
+[node name="Marker2D77" type="Marker2D" parent="pontos_itens" unique_id=2071567640]
+position = Vector2(2048, 766)
+rotation = -1.0862778
+
+[node name="Marker2D78" type="Marker2D" parent="pontos_itens" unique_id=984944927]
+position = Vector2(2332.0002, 789.00006)
+rotation = -1.0862778
+
+[node name="Marker2D79" type="Marker2D" parent="pontos_itens" unique_id=389309099]
+position = Vector2(2146, 997)
+rotation = -1.0862778
+
+[node name="Marker2D80" type="Marker2D" parent="pontos_itens" unique_id=419849732]
+position = Vector2(2105.9998, 1178)
+rotation = -1.0862778
+
+[node name="Marker2D81" type="Marker2D" parent="pontos_itens" unique_id=940900351]
+position = Vector2(1990.9998, 1398.9999)
+rotation = -1.0862778
+
+[node name="Marker2D82" type="Marker2D" parent="pontos_itens" unique_id=820166381]
+position = Vector2(1725.0001, 1429.0001)
+rotation = -1.0862778
+
+[node name="Marker2D83" type="Marker2D" parent="pontos_itens" unique_id=954699956]
+position = Vector2(1506.9999, 1399)
+rotation = -1.0862778
+
+[node name="Marker2D84" type="Marker2D" parent="pontos_itens" unique_id=688080819]
+position = Vector2(1489, 1311.0001)
+rotation = -1.0862778
+
+[node name="Marker2D85" type="Marker2D" parent="pontos_itens" unique_id=1493980202]
+position = Vector2(1574, 1575)
+rotation = -1.0862778
+
+[node name="Marker2D86" type="Marker2D" parent="pontos_itens" unique_id=27031517]
+position = Vector2(1794.9998, 1392)
+rotation = -1.0862778
+
+[node name="Marker2D87" type="Marker2D" parent="pontos_itens" unique_id=1111197330]
+position = Vector2(1639, 1510.0001)
+rotation = -1.0862778
+
+[node name="Marker2D88" type="Marker2D" parent="pontos_itens" unique_id=1876634551]
+position = Vector2(521.99976, 1164)
+rotation = -1.0862778
+
+[node name="Marker2D89" type="Marker2D" parent="pontos_itens" unique_id=287393590]
+position = Vector2(657.99994, 924.9999)
+rotation = -1.0862778
+
+[node name="Marker2D90" type="Marker2D" parent="pontos_itens" unique_id=956165789]
+position = Vector2(658, 717)
+rotation = -1.0862778
+
 [node name="HUD" parent="." unique_id=870179863 instance=ExtResource("31_8lbhi")]
 
 [node name="ciclo_dia" type="CanvasModulate" parent="." unique_id=1893279504]

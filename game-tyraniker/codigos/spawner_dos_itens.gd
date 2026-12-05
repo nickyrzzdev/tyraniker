@@ -1,8 +1,8 @@
 extends Node2D
 @export var cena_item: PackedScene
 @export var pontos_itens: Node2D 
-@export var qtd_madeira := 33
-@export var qtd_sal := 20
+@export var qtd_madeira := 60
+@export var qtd_sal := 30
 @export var qtd_machado := 1
 
 

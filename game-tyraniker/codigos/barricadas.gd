@@ -14,3 +14,4 @@ func _ao_destruir_barricada() -> void:
 	caidas += 1
 	if caidas == total:
 		casa_invadida.emit() #emite que a casa foi invadida
+		GameState.terminar(false)

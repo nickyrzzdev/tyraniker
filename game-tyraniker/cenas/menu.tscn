@@ -54,7 +54,6 @@ layout_mode = 2
 text = "SAIR DO JOGO"
 
 [node name="creditos" type="Control" parent="." unique_id=1146591220]
-visible = false
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -69,9 +68,9 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+color = Color(0.15686275, 0, 0, 1)
 
 [node name="texto" type="Label" parent="creditos" unique_id=714139475]
-modulate = Color(0, 0, 0, 1)
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -84,10 +83,10 @@ offset_right = 20.0
 offset_bottom = 8.0
 grow_horizontal = 2
 grow_vertical = 2
-text = "Inspiração visual
-- Hylics 2 (Mason Lindroth): [página do jogo](https://mason-lindroth.itch.io/hylics-2)
+text = "Inspiracao visual
+- Hylics 2 (Mason Lindroth): [pagina do jogo](https://mason-lindroth.itch.io/hylics-2)
 
-Sons e música (itch.io)
+Sons e musica (itch.io)
 | Passos | https://liminal-space-dev.itch.io/free-horror-sfx-sounds | Liminal Games | Creative Commons Zero v1.0 Universal |
 | Ambiente de noite | https://liminal-space-dev.itch.io/free-horror-sfx-sounds |  Liminal Games | Creative Commons Zero v1.0 Universal |
 | Música tensa | https://gil-guzman.itch.io/horror-music-collection-free-sampler | Gil Guzman | CC0 |
@@ -101,8 +100,6 @@ FREE Adventurer 2D Pixel Art | https://xzany.itch.io/top-down-adventurer-charact
 horizontal_alignment = 1
 
 [node name="voltar" type="Button" parent="creditos" unique_id=48485896]
-modulate = Color(0, 0, 0, 1)
-self_modulate = Color(0, 0, 0, 1)
 layout_mode = 0
 offset_right = 89.0
 offset_bottom = 39.0
